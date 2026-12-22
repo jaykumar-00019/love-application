@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Love Note</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="hearts" aria-hidden="true"></div>
+  <main class="card">
+    <div class="heart" aria-hidden="true">♥</div>
+    <section id="ask">
+      <p class="eyebrow">A LITTLE LOVE NOTE</p>
+      <h1>What's your name?</h1>
+      <p>There's a special message waiting for you.</p>
+      <form id="name-form">
+        <label for="name">Your name</label>
+        <input id="name" name="name" placeholder="Enter your name" maxlength="60" required autocomplete="given-name">
+        <button type="submit">Reveal message ♥</button>
+      </form>
+    </section>
+    <section id="message" hidden aria-live="polite">
+      <p class="eyebrow">JUST FOR YOU</p>
+      <h1 id="love-text"></h1>
+      <p>You make the world a little brighter.</p>
+      <button id="reset" type="button">Try another name</button>
+    </section>
+  </main>
+</body>
+</html>
